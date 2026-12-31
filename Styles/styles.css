@@ -40,6 +40,40 @@ a {
 }
 
 /* =========================
+   SCROLL REVEAL
+========================= */
+.scroll-reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.9s ease, transform 0.9s ease;
+}
+
+.scroll-reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+/* =========================
+   CUSTOM CLIPBOARD NOTIFICATION
+========================= */
+.clipboard-notification {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: var(--card);
+    color: var(--text);
+    padding: 10px 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px #8b5cf640;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+}
+
+.clipboard-notification.show {
+    opacity: 1;
+}
+
+/* =========================
    3. NAVIGATION BAR
 ========================= */
 /* When scrolled, we "float the header with rounded corners */
@@ -195,6 +229,12 @@ body.light-mode .hero::before {
     box-shadow: 0 0 40px #8b5cf650;
 }
 
+.type-animation {
+    display: inline-block;
+    font-weight: bold;
+    color: var(--accent);
+}
+
 /* =========================
    5. BUTTONS
 ========================= */
@@ -258,6 +298,17 @@ section {
     font-weight: bold;
 }
 
+.about div {
+    color: var(--muted);
+    max-width: 800px;
+    font-weight: bold;
+}
+
+.about ul {
+    color: var(--muted);
+    max-width: 800px;
+    font-weight: bold;
+}
 /* =========================
    7. SKILLS
 ========================= */
@@ -321,6 +372,15 @@ section {
     width: 100%;
     border-radius: 8px;
     margin-bottom: 15px;
+}
+
+.project-card a {
+    color: var(--accent);
+    margin-bottom: 15px;
+}
+
+.project-card a:hover {
+    text-decoration: underline;
 }
 
 /* =========================
